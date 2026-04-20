@@ -1,0 +1,1 @@
+# wp-forminator-integration-rd
